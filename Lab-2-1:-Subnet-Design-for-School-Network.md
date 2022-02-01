@@ -1,3 +1,12 @@
+Tech Journal Entry for Lab 2-1 Subnet Design
+
+-   Commands to navigate different modes on a Cisco Switch/Router (enable, config, and more) and how you know what mode you are in
+-   Commands to create VLANs on a switch
+-   Setting access and trunk ports on a switch
+-   Configure interfaces in "ranges."
+
+* * * * *
+
 Commands to navigate different modes on a Cisco Switch / Router
 
 -   *exit* -- exits current mode
