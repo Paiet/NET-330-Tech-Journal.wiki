@@ -9,3 +9,6 @@ After downloading PuTTY, connect the console cable with Cisco Router or Switch, 
 - Stop bits: 1
 
 - Flow control: none (depends on the device you're connecting to)
+
+Refrenced
+- How to Use Putty Terminal Emulator to Configure, Monitor or Manage a Cisco Router or Switch, https://www.omnisecu.com/cisco-certified-network-associate-ccna/how-to-use-putty-to-configure-or-monitor-a-cisco-router-or-switch.php#:~:text=1)%20After%20downloading%20PuTTY%2C%20connect,is%20COM4%20in%20below%20example. 
