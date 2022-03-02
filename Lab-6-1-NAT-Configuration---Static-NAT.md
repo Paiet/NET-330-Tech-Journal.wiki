@@ -48,7 +48,7 @@ R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2
 
 From the PC's, test connectivity by pinging the router address of 20.0.0.1 and 30.0.0.1
 
- As you have seen in the configuration, there is no direct route to 10.0.0.2 from the  30.0.0.0/8 network. So the PCs cannot reach it - test with ping and it should fail.
+As you have seen in the configuration, there is no direct route to 10.0.0.2 from the  30.0.0.0/8 network. So the PCs cannot reach it - test with ping and it should fail.
 
 Configure Static NAT on Router 1
 
