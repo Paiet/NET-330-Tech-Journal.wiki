@@ -17,7 +17,7 @@ We use TLS to protect packets at layer 6
       - firewall/concentrator 
           - d
 
-## OSI layer for VPN
+## OSI layers for VPN
 -   Layer 5 - Session
     -   Responsible for setting up, managing, and tearing down\
         sessions between Presentation Layer entities
